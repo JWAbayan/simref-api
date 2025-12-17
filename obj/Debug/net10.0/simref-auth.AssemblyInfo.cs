@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("simref-auth")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4687503bf0c1c39341452985a722225e7565cfb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("simref-auth")]
 [assembly: System.Reflection.AssemblyTitleAttribute("simref-auth")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -36,3 +36,4 @@ d:\Dev\Projects\simref-api\simref-auth\obj\Debug\net10.0\refint\simref-auth.dll
 d:\Dev\Projects\simref-api\simref-auth\obj\Debug\net10.0\simref-auth.pdb
 d:\Dev\Projects\simref-api\simref-auth\obj\Debug\net10.0\simref-auth.genruntimeconfig.cache
 d:\Dev\Projects\simref-api\simref-auth\obj\Debug\net10.0\ref\simref-auth.dll
+d:\Dev\Projects\simref-api\simref-auth\obj\Debug\net10.0\simref-auth.sourcelink.json

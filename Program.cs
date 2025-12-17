@@ -15,6 +15,7 @@ app.MapGet("/health", async (IConfiguration config) =>
     {
         using var connection = NpgsqlDataSource.Create(connectionString);
         await connection.OpenConnectionAsync();
+
         return Results.Ok("Connection Healthy!");
     }catch(Exception e)
     {

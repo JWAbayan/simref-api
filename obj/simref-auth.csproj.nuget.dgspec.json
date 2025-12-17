@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj": {}
+    "D:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj": {}
   },
   "projects": {
-    "d:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj": {
+    "D:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj",
+        "projectUniqueName": "D:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj",
         "projectName": "simref-auth",
-        "projectPath": "d:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj",
+        "projectPath": "D:\\Dev\\Projects\\simref-api\\simref-auth\\simref-auth.csproj",
         "packagesPath": "C:\\Users\\johna\\.nuget\\packages\\",
-        "outputPath": "d:\\Dev\\Projects\\simref-api\\simref-auth\\obj\\",
+        "outputPath": "D:\\Dev\\Projects\\simref-api\\simref-auth\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Tools\\Visual Studio Community 2022\\Shared\\NuGetPackages"
@@ -50,6 +50,10 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[10.0.1, )"
